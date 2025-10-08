@@ -9,6 +9,7 @@ import client5 from "@/assets/client-5.jpg";
 import client6 from "@/assets/client-6.jpg";
 import client7 from "@/assets/client-7.jpg";
 import client8 from "@/assets/client-8.jpg";
+import client9 from "@/assets/client-9.jpg";
 
 const testimonials = [
   {
@@ -49,7 +50,7 @@ const testimonials = [
   },
   {
     text: "Awais managed my business marketing and ad designs perfectly. His ideas are unique, effective, and show real professionalism. Highly recommended!",
-    author: "Usman Khan",
+    author: "Usman Shafqat",
     role: "Business Owner",
     image: client7,
   },
@@ -58,6 +59,12 @@ const testimonials = [
     author: "Kizna Malik",
     role: "Social Media Manager",
     image: client8,
+  },
+  {
+    text: "The designs Awais created gave my social media pages a fresh, modern look. His creativity and attention to detail truly make him stand out.",
+    author: "Arooj Khan Advocate",
+    role: "Advocate",
+    image: client9,
   },
 ];
 

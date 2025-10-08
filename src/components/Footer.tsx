@@ -98,7 +98,7 @@ const Footer = () => {
               </h3>
               <div className="flex gap-4 mb-6">
                 <a 
-                  href="https://facebook.com" 
+                  href="https://www.facebook.com/share/1ELAY2TRg8/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-gradient-accent rounded-full flex items-center justify-center hover:scale-110 transition-transform shadow-glow"
@@ -114,7 +114,7 @@ const Footer = () => {
                   <Instagram className="w-5 h-5 text-white" />
                 </a>
                 <a 
-                  href="https://linkedin.com" 
+                  href="https://www.linkedin.com/in/awais-raza-3a30b5359?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-gradient-accent rounded-full flex items-center justify-center hover:scale-110 transition-transform shadow-glow"
