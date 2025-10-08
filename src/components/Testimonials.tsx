@@ -21,7 +21,7 @@ const testimonials = [
   {
     text: "I hired Awais for social media and design work for my tourism company in Dubai. His ads and visuals helped increase our brand visibility. Excellent work!",
     author: "Afaq Khan ",
-    role: "Tourism Company Owner, Dubai",
+    role: "Client",
     image: client2,
   },
   {
